@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#173f38" />
+  <meta name="description" content="Prototaip aplikasi Becoming As-Sabiqun, Quranic Parenting Companion untuk ibu bapa dan pendidik." />
+  <title>Becoming As-Sabiqun | Quranic Parenting Companion</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient"></div>
+  <div class="prototype-label">Interactive Prototype</div>
+
+  <div class="desktop-shell">
+    <aside class="side-panel">
+      <div class="brand-lockup">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none">
+            <path d="M24 5C17.2 11.2 12.5 18.6 12.5 26.6c0 7 5.3 12.4 11.5 12.4s11.5-5.4 11.5-12.4C35.5 18.6 30.8 11.2 24 5Z" stroke="#F0D693" stroke-width="2.4"/>
+            <path d="M18 27.5c2.3-2.6 4.3-3.8 6-3.8s3.7 1.2 6 3.8" stroke="white" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M24 15v16" stroke="white" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h1>Becoming As-Sabiqun</h1>
+        <p>Quranic Parenting Companion</p>
+      </div>
+
+      <div class="side-copy">
+        <p class="eyebrow">Aplikasi untuk keluarga</p>
+        <h2>Didik dengan arah, bukan sekadar reaksi.</h2>
+        <p>Pelan pembentukan anak berasaskan umur, rutin harian, refleksi ibu bapa dan sumber pembelajaran dalam satu tempat.</p>
+      </div>
+
+      <div class="side-points">
+        <div class="side-point"><span>✓</span><span>Pelan umur 0 hingga 21 tahun</span></div>
+        <div class="side-point"><span>◷</span><span>Rutin rumah yang mudah diikuti</span></div>
+        <div class="side-point"><span>✦</span><span>Modul, bengkel dan komuniti</span></div>
+      </div>
+
+      <div class="demo-note">Prototaip konsep untuk menunjukkan bagaimana kandungan Becoming As-Sabiqun boleh berkembang menjadi produk digital yang tersusun dan boleh diskalakan.</div>
+    </aside>
+
+    <main class="app-wrap">
+      <header class="topbar">
+        <div class="mobile-brand">
+          <div class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none">
+              <path d="M24 5C17.2 11.2 12.5 18.6 12.5 26.6c0 7 5.3 12.4 11.5 12.4s11.5-5.4 11.5-12.4C35.5 18.6 30.8 11.2 24 5Z" stroke="#F0D693" stroke-width="2.4"/>
+              <path d="M18 27.5c2.3-2.6 4.3-3.8 6-3.8s3.7 1.2 6 3.8" stroke="white" stroke-width="2.2" stroke-linecap="round"/>
+              <path d="M24 15v16" stroke="white" stroke-width="2.2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div><strong>As-Sabiqun</strong><small>Parent Companion</small></div>
+        </div>
+        <div class="topbar-actions">
+          <button class="icon-btn" aria-label="Notifikasi" onclick="showToast('Tiada notifikasi baharu')">🔔</button>
+          <button class="profile-pill" onclick="showToast('Profil anak: Aiman, 5 tahun')" aria-label="Buka profil">
+            <div class="avatar">AI</div>
+            <div><strong>Aiman</strong><small>5 tahun</small></div>
+          </button>
+        </div>
+      </header>
+
+      <section id="home" class="view active">
+        <div class="hero">
+          <div class="hero-content">
+            <p class="eyebrow">Assalamualaikum, Ummi</p>
+            <h2>Satu langkah kecil hari ini, satu asas besar untuk akhirat.</h2>
+            <p>Teruskan perjalanan minggu ini dengan fokus kepada syukur, amanah dan hubungan yang lebih tenang bersama anak.</p>
+            <div class="hero-actions">
+              <button class="btn btn-primary" onclick="switchView('routine')">Mulakan rutin hari ini</button>
+              <button class="btn btn-secondary" onclick="openModal('weekly')">Lihat fokus mingguan</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card"><small>Streak keluarga</small><div class="stat-value">7 hari</div><div class="stat-meta">Terbaik bulan ini</div></div>
+          <div class="stat-card"><small>Aktiviti selesai</small><div class="stat-value" id="statCompleted">5/8</div><div class="stat-meta">Hari ini</div></div>
+          <div class="stat-card"><small>Modul aktif</small><div class="stat-value">3</div><div class="stat-meta">Umur 5 hingga 6</div></div>
+          <div class="stat-card"><small>Masa berkualiti</small><div class="stat-value">32 min</div><div class="stat-meta">Sasaran 45 min</div></div>
+        </div>
+
+        <div class="section-head">
+          <div><p class="eyebrow">Bimbingan hari ini</p><h3>Fokus keluarga</h3></div>
+          <button class="text-link" onclick="switchView('plan')">Buka pelan penuh →</button>
+        </div>
+
+        <div class="dashboard-grid">
+          <div class="card focus-card">
+            <p class="eyebrow">Minggu 3</p>
+            <h4>Syukur & Amanah</h4>
+            <p>Bantu anak melihat nikmat dalam perkara kecil dan membina rasa tanggungjawab melalui tugasan yang sesuai dengan usianya.</p>
+            <div class="activity-row">
+              <div class="activity-icon">☀</div>
+              <div><strong>Aktiviti: Tiga nikmat hari ini</strong><small>5 minit, selepas Maghrib</small></div>
+            </div>
+            <div class="activity-row">
+              <div class="activity-icon">🧺</div>
+              <div><strong>Tugasan: Simpan pakaian sendiri</strong><small>Kemahiran hidup, dengan bantuan minimum</small></div>
+            </div>
+          </div>
+
+          <div class="card progress-card">
+            <p class="eyebrow">Kemajuan minggu</p>
+            <div class="progress-ring-wrap">
+              <div class="progress-ring" id="progressRing"><div><strong id="progressPercent">62%</strong><span>selesai</span></div></div>
+            </div>
+            <div class="mini-goal"><span class="dot"></span><div><strong>Sasaran seterusnya</strong><small>Lengkapkan rutin sebelum tidur</small></div></div>
+          </div>
+        </div>
+
+        <div class="section-head">
+          <div><p class="eyebrow">Rutin ringkas</p><h3>Seterusnya untuk diselesaikan</h3></div>
+          <button class="text-link" onclick="resetTasks()">Reset demo</button>
+        </div>
+        <div class="routine-list" id="homeTasks"></div>
+      </section>
+
+      <section id="plan" class="view">
+        <div class="page-intro">
+          <div><p class="eyebrow">Pelan perkembangan</p><h2>Fitrah Years</h2><p>Pilih tahap umur untuk melihat fokus pembentukan, aktiviti dan kemahiran yang sesuai. Kandungan sebenar boleh disusun mengikut framework Becoming As-Sabiqun.</p></div>
+          <button class="btn btn-green" onclick="openModal('profile')">Ubah profil anak</button>
+        </div>
+
+        <div class="age-tabs" id="ageTabs">
+          <button class="age-tab" data-age="0-2">0-2 tahun</button>
+          <button class="age-tab" data-age="3-4">3-4 tahun</button>
+          <button class="age-tab active" data-age="5-6">5-6 tahun</button>
+          <button class="age-tab" data-age="7-9">7-9 tahun</button>
+          <button class="age-tab" data-age="10-12">10-12 tahun</button>
+          <button class="age-tab" data-age="13+">13+ tahun</button>
+        </div>
+
+        <div class="module-grid" id="moduleGrid"></div>
+
+        <div class="card track-banner">
+          <div><p class="eyebrow">Cadangan berdasarkan umur</p><h4>Pelan 21 hari: Anak belajar bertanggungjawab</h4><p>Aktiviti mikro, checklist ibu bapa dan refleksi mingguan. Boleh dibuka sebagai modul premium atau bonus pembelian bundle.</p></div>
+          <button class="btn btn-green" onclick="showToast('Pelan 21 hari ditambah ke dashboard')">Tambah pelan</button>
+        </div>
+      </section>
+
+      <section id="routine" class="view">
+        <div class="page-intro">
+          <div><p class="eyebrow">Amalan di rumah</p><h2>Rutin Keluarga</h2><p>Checklist ringkas untuk mengurangkan arahan berulang dan membantu anak membina kebiasaan secara perlahan.</p></div>
+        </div>
+
+        <div class="card routine-hero">
+          <div><p class="eyebrow">Hari ini</p><h3>Isnin, rutin yang tenang</h3><p>Fokus bukan untuk sempurna. Fokusnya ialah konsisten, hubungan yang baik dan memberi ruang anak belajar.</p></div>
+          <div class="score-box"><strong id="routineScore">5/8</strong><span>aktiviti selesai</span></div>
+        </div>
+
+        <div class="routine-columns" id="routineColumns"></div>
+
+        <div class="card journal-card">
+          <p class="eyebrow">Refleksi ibu bapa</p>
+          <h3 style="margin:7px 0 0">Apa yang berjalan dengan baik hari ini?</h3>
+          <textarea id="journal" placeholder="Contoh: Aiman cuba simpan mainan tanpa disuruh kali kedua..."></textarea>
+          <div class="journal-actions"><span class="save-status" id="saveStatus">Nota disimpan secara automatik pada peranti ini</span><button class="btn btn-green" onclick="saveJournal()">Simpan refleksi</button></div>
+        </div>
+      </section>
+
+      <section id="learn" class="view">
+        <div class="page-intro">
+          <div><p class="eyebrow">Ilmu untuk ibu bapa & pendidik</p><h2>Pusat Pembelajaran</h2><p>Satukan bengkel, video pendek, worksheet dan bahan rujukan agar ahli komuniti tidak perlu mencari semula bahan di Telegram.</p></div>
+        </div>
+
+        <div class="learning-grid">
+          <div class="card workshop-card">
+            <p class="eyebrow">Bengkel utama</p>
+            <h3>Quranic & Prophetic Framework of Parenting & Education</h3>
+            <p>Perjalanan memahami tujuan pendidikan, membina jiwa dan melihat parenting melalui lensa Al-Quran dan sirah.</p>
+            <div class="workshop-meta"><span>🎥 Video workshop</span><span>📄 Nota & worksheet</span><span>💬 Komuniti</span></div>
+            <button class="btn btn-primary" onclick="openModal('workshop')">Lihat struktur bengkel</button>
+          </div>
+
+          <div class="lesson-stack">
+            <div class="card lesson-card" onclick="showToast('Membuka pelajaran: Education sebagai amanah')"><div class="lesson-top"><div class="lesson-thumb">01</div><div><strong>Education sebagai amanah</strong><small>12 minit, asas framework</small></div></div><div class="progress-line"><span style="width:100%"></span></div></div>
+            <div class="card lesson-card" onclick="showToast('Membuka pelajaran: Fitrah dan peranan ibu bapa')"><div class="lesson-top"><div class="lesson-thumb">02</div><div><strong>Fitrah dan peranan ibu bapa</strong><small>18 minit, sedang dipelajari</small></div></div><div class="progress-line"><span style="width:52%"></span></div></div>
+            <div class="card lesson-card" onclick="showToast('Pelajaran akan dibuka selepas modul 2')"><div class="lesson-top"><div class="lesson-thumb">03</div><div><strong>Adab, karakter dan tanggungjawab</strong><small>15 minit, terkunci</small></div></div><div class="progress-line"><span style="width:8%"></span></div></div>
+          </div>
+        </div>
+
+        <div class="resource-grid">
+          <div class="card resource-card"><div class="module-icon">📋</div><h4>Checklist Solat Readiness</h4><p>Penilaian mudah untuk melihat kesediaan dan kemajuan anak tanpa tekanan.</p><button class="btn btn-ghost btn-full" onclick="showToast('Checklist dibuka')">Buka checklist</button></div>
+          <div class="card resource-card"><div class="module-icon">🌤</div><h4>Panduan Tantrum</h4><p>Langkah refleksi sebelum, semasa dan selepas emosi anak memuncak.</p><button class="btn btn-ghost btn-full" onclick="showToast('Panduan dibuka')">Buka panduan</button></div>
+          <div class="card resource-card"><div class="module-icon">🏫</div><h4>Character at School</h4><p>Aktiviti dan template yang boleh digunakan oleh guru atau school leader.</p><button class="btn btn-ghost btn-full" onclick="showToast('Sumber pendidik dibuka')">Lihat sumber</button></div>
+        </div>
+      </section>
+
+      <section id="shop" class="view">
+        <div class="card shop-hero">
+          <div>
+            <p class="eyebrow">Produk pilihan</p>
+            <h2>Quranic Parent Bundle Kit</h2>
+            <p>Plane 1: Fitrah Years untuk anak usia 0 hingga 6 tahun. Aktiviti ikut umur, checklist kemahiran hidup, rutin harian, panduan tantrum, solat readiness dan parent reflection sheet.</p>
+            <div class="price-row"><strong>RM25</strong><span>harga pengenalan</span></div>
+            <div class="hero-actions">
+              <a class="btn btn-green" href="https://wa.me/60166263934?text=Assalamualaikum%2C%20saya%20berminat%20dengan%20Quranic%20Parent%20Bundle%20Kit" target="_blank" rel="noopener">Tempah melalui WhatsApp</a>
+              <button class="btn btn-ghost" onclick="openModal('bundle')">Lihat kandungan</button>
+            </div>
+          </div>
+          <div class="kit-visual" aria-label="Ilustrasi bundle kit">
+            <div class="worksheet"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+            <div class="kit-book"><small>Plane 1</small><h4>Fitrah Years</h4><p>Quranic Parent Bundle Kit</p></div>
+          </div>
+        </div>
+
+        <div class="section-head"><div><p class="eyebrow">Ekosistem produk</p><h3>Cadangan penawaran seterusnya</h3></div></div>
+        <div class="product-grid">
+          <div class="card product-card"><div class="product-visual">🎓</div><h4>Workshop Access</h4><p>Rakaman bengkel, nota, worksheet dan ruang soalan peserta.</p><div class="product-bottom"><strong>Premium</strong><button class="text-link" onclick="openModal('workshop')">Butiran →</button></div></div>
+          <div class="card product-card"><div class="product-visual">🗓</div><h4>21-Day Family Challenge</h4><p>Cabaran berstruktur dengan notifikasi dan tracker kemajuan keluarga.</p><div class="product-bottom"><strong>Coming soon</strong><button class="text-link" onclick="showToast('Senarai menunggu dibuka')">Join waitlist →</button></div></div>
+          <div class="card product-card"><div class="product-visual">🏫</div><h4>Educator Toolkit</h4><p>Rancangan aktiviti, rubrik karakter dan bahan untuk sekolah atau guru.</p><div class="product-bottom"><strong>Institution</strong><button class="text-link" onclick="showToast('Borang sekolah dibuka')">Untuk sekolah →</button></div></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <nav class="bottom-nav" aria-label="Navigasi utama">
+    <button class="nav-btn active" data-view="home"><span>⌂</span><span>Utama</span></button>
+    <button class="nav-btn" data-view="plan"><span>◫</span><span>Pelan</span></button>
+    <button class="nav-btn" data-view="routine"><span>✓</span><span>Amalan</span></button>
+    <button class="nav-btn" data-view="learn"><span>◉</span><span>Ilmu</span></button>
+    <button class="nav-btn" data-view="shop"><span>▣</span><span>Kedai</span></button>
+  </nav>
+
+  <div class="toast" id="toast"></div>
+
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" onclick="if(event.target===this) closeModal()">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div><p class="eyebrow" id="modalEyebrow">Maklumat</p><h3 id="modalTitle">Tajuk</h3></div>
+        <button class="close-btn" onclick="closeModal()" aria-label="Tutup">✕</button>
+      </div>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
